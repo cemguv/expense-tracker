@@ -18,22 +18,22 @@
   <style>
 /* ---------- Colors and basic settings ---------- */
 :root {
-  --bg: #f4f6fb;
+  --bg: #f2f7f3;           /* very light green page background */
   --card: #ffffff;
   --text: #1f2937;
   --muted: #6b7280;
-  --border: #e5e7eb;
-  --primary: #4f46e5;
-  --primary-hover: #4338ca;
+  --border: #dfe8e2;
+  --primary: #15803d;       /* green: total box, buttons */
+  --primary-hover: #166534;
   --danger: #dc2626;
   --input-bg: #ffffff;
-  --soft: #eef2ff;          /* light purple: tags, bar tracks, hover */
-  --accent-text: #4f46e5;   /* purple text on light backgrounds */
-  --bar: #4f46e5;
+  --soft: #e3f4e8;          /* light green: tags, bar tracks, hover */
+  --accent-text: #166534;   /* darker green text, readable on light green */
+  --bar: #16a34a;
   --danger-soft: #fee2e2;
-  --editing-bg: #f8f9ff;
+  --editing-bg: #f3faf5;
   --shadow: 0 1px 3px rgba(0, 0, 0, 0.06), 0 4px 12px rgba(0, 0, 0, 0.04);
-  --focus-ring: rgba(79, 70, 229, 0.15);
+  --focus-ring: rgba(21, 128, 61, 0.18);
   color-scheme: light;      /* tells the browser to draw date pickers etc. in light */
 }
 
@@ -42,39 +42,39 @@
    the toggle button), or when you choose dark with the toggle button. */
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --bg: #0f1117;
-    --card: #1a1d27;
+    --bg: #0d1310;
+    --card: #18211b;
     --text: #e5e7eb;
     --muted: #9ca3af;
-    --border: #2e3240;
+    --border: #2a3a2f;
     --danger: #f87171;
-    --input-bg: #11131a;
-    --soft: #262a45;
-    --accent-text: #a5b4fc;
-    --bar: #818cf8;
+    --input-bg: #0f1712;
+    --soft: #1d3a27;
+    --accent-text: #86efac;
+    --bar: #4ade80;
     --danger-soft: #3b1d1d;
-    --editing-bg: #202436;
+    --editing-bg: #1b2b20;
     --shadow: 0 1px 3px rgba(0, 0, 0, 0.4);
-    --focus-ring: rgba(129, 140, 248, 0.3);
+    --focus-ring: rgba(74, 222, 128, 0.3);
     color-scheme: dark;
   }
 }
 
 :root[data-theme="dark"] {
-  --bg: #0f1117;
-  --card: #1a1d27;
+  --bg: #0d1310;
+  --card: #18211b;
   --text: #e5e7eb;
   --muted: #9ca3af;
-  --border: #2e3240;
+  --border: #2a3a2f;
   --danger: #f87171;
-  --input-bg: #11131a;
-  --soft: #262a45;
-  --accent-text: #a5b4fc;
-  --bar: #818cf8;
+  --input-bg: #0f1712;
+  --soft: #1d3a27;
+  --accent-text: #86efac;
+  --bar: #4ade80;
   --danger-soft: #3b1d1d;
-  --editing-bg: #202436;
+  --editing-bg: #1b2b20;
   --shadow: 0 1px 3px rgba(0, 0, 0, 0.4);
-  --focus-ring: rgba(129, 140, 248, 0.3);
+  --focus-ring: rgba(74, 222, 128, 0.3);
   color-scheme: dark;
 }
 
